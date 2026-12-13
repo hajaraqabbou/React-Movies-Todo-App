@@ -1,0 +1,32 @@
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+  text-align: left;
+}
+
+.movie-card {
+  overflow: hidden;
+  border-radius: 12px;
+  background: #eeeefa;
+}
+
+.movie-card img,
+.movie-no-poster {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.movie-no-poster {
+  display: grid;
+  place-items: center;
+  background: #e1e4ee;
+}
+
+.movie-card h2 {
+  margin: 0;
+  padding: 10px;
+  font-size: 1rem;
+}
